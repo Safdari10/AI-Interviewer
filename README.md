@@ -1,7 +1,6 @@
+# AI-Interviewer
 
-# AI Mock Interviewer
-
-An AI-powered application that simulates professional job interviews. The app conducts interviews step-by-step, asking tailored questions based on user responses, and provides structured feedback at the end of the interview.
+An AI-powered application that simulates professional job interviews. AI-Interviewer conducts interviews step-by-step, asking tailored questions based on user responses, and provides structured feedback at the end of the interview.
 
 ---
 
@@ -36,44 +35,51 @@ An AI-powered application that simulates professional job interviews. The app co
 ### Steps
 
 1. **Create the Project**  
-   This project was bootstrapped using the following command:  
+   This project was bootstrapped using the following command:
+
    ```bash
    pnpm create-next-app@latest
    ```
+
    - Chose `TypeScript` for the project setup.
 
-2. **Clone the Repository**  
+2. **Clone the Repository**
+
    ```bash
    git clone <repository-url>
-   cd ai-mock-interviewer
+   cd ai-interviewer
    ```
 
 3. **Install Dependencies**  
-   Use `pnpm` to install project dependencies:  
+   Use `pnpm` to install project dependencies:
+
    ```bash
    pnpm install
    ```
 
 4. **Environment Variables**  
-   Create a `.env.local` file in the root directory and add your Gemini API key:  
+   Create a `.env.local` file in the root directory and add your Gemini API key:
+
    ```env
    GEMINI_API_KEY=your_google_gemini_api_key
    ```
 
-5. **Run the Development Server**  
+5. **Run the Development Server**
+
    ```bash
    pnpm dev
    ```
 
 6. **Build for Production**  
-   To build and start the app in production mode:  
+   To build and start the app in production mode:
+
    ```bash
    pnpm build
    pnpm start
    ```
 
 7. **Linting**  
-   Run the linter to check for code quality:  
+   Run the linter to check for code quality:
    ```bash
    pnpm lint
    ```
